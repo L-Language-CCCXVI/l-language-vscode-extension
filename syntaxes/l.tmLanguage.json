@@ -101,13 +101,13 @@
         },
         {
           "name": "keyword.other.l",
-          "match": "\\b(async|enum|extern|fn)\\b"
+          "match": "\\b(async|check|enum|extern|fn)\\b"
         }
       ]
     },
     "builtins": {
       "name": "support.function.builtin.l",
-      "match": "\\b(now|ascend|average|average_unchecked|await|count|descend|deserialize|get_enumeration_definition|graph|iascend|idesend|import|key|max|min|negate|print|random|random_secure|refcount|serialize|sleep|standard_deviation|standard_deviation_unchecked|sum|sum_unchecked|type|value|add_http_route|connect|correlation|correlation_unchecked|http_connect|insert|insert!|map|moving_average|moving_average_unchecked|range|record|record_http_requests|table|weighted_average|insert_graph_edge|insert_graph_node|load_csv|save_graph|save_table|load_graph|load_historical_tables|replay|delete|delete!|search|select|update|update!)(?=\\[)"
+      "match": "\\b(now|ascend|average|average_unchecked|await|count|descend|deserialize|get_enumeration_definition|graph|iascend|idesend|import|key|max|min|negate|print|random|random_secure|refcount|serialize|sleep|standard_deviation|standard_deviation_unchecked|sum|sum_unchecked|type|type_symbol|value|add_http_route|connect|correlation|correlation_unchecked|http_connect|insert|insert!|map|moving_average|moving_average_unchecked|range|record|record_http_requests|table|weighted_average|insert_graph_edge|insert_graph_node|load_csv|save_graph|save_table|load_graph|load_historical_tables|replay|delete|delete!|search|select|update|update!)(?=\\[)"
     },
     "constants": {
       "patterns": [

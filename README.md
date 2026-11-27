@@ -2,7 +2,7 @@
 
 Syntax highlighting for the **L Language** (`.ll` files).
 
-L-Language is a programming language for real-time data analysis, featuring columnar and graph databases as first-class types.
+L Language is a programming language for real-time data analysis, featuring columnar and graph databases as first-class types.
 
 ## Features
 
@@ -37,7 +37,7 @@ This extension provides syntax highlighting for:
 
 ## Usage
 
-Files with the `.ll` extension are automatically recognized as Theta source files.
+Files with the `.ll` extension are automatically recognized as L source files.
 
 ## Example
 
@@ -80,3 +80,7 @@ $ ./scripts/packaging.sh
 
 - [L Language Website](https://l-lang.com)
 - [Tutorial](https://l-lang.com/tutorials/)
+
+## Note
+
+L version **v2026.11.0** or later is required.
