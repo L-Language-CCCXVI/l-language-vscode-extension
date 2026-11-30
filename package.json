@@ -2,7 +2,7 @@
   "name": "l-language-vscode-extension",
   "displayName": "L Language",
   "description": "Language support for the L language",
-  "version": "2026.11.0",
+  "version": "2026.11.1",
   "publisher": "L-Language",
   "homepage": "https://l-lang.com",
   "repository": "https://github.com/L-Language-CCCXVI/l-language-vscode-extension",

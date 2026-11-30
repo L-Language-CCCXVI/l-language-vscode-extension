@@ -1,10 +1,12 @@
 # L Language Visual Studio Code Extension
 
-Syntax highlighting for the **L Language** (`.ll` files).
+Syntax highlighting and language support for the **L Language** (`.ll` files).
 
 L Language is a programming language for real-time data analysis, featuring columnar and graph databases as first-class types.
 
-## Features
+## 1. Features
+
+### 1.1. Syntax Highlighting
 
 This extension provides syntax highlighting for:
 
@@ -35,11 +37,29 @@ This extension provides syntax highlighting for:
 - **Built-in functions** — `select`, `update`, `delete`, `insert`, `table`, `graph`, `map`, `count`, `range`, `save_table`, `load_csv`, `import`, `sleep`, `await`, and more
 - **Function calls** — any `identifier[...]` call
 
-## Usage
+### 1.2. Language Support (LSP Client)
+
+This extension provides the LSP client.
+
+#### 1.2.1. Supported Functionalities
+
+`L` supports following LSP functionalities:
+
+- Hover: Get definition of variables
+- Completion: Get completion candidates for typeing
+- Diagnostics: Get code error on IDE
+
+#### 1.2.2. Configuration
+
+- `l-language-vscode-extension.serverPath`: Path to the `L` binary. If empty, it falls back to `L` on the `PATH`.
+- `l-language-vscode-extension.includeDirectory`: Root directory for including L files. Workspace directory is used if it is empty. The value must end with '/'
+- `l-language-vscode-extension.trace.server`: Trace level of LSP server.
+
+## 2. Usage
 
 Files with the `.ll` extension are automatically recognized as L source files.
 
-## Example
+## 3. Example
 
 ```l
 // Include module
@@ -61,13 +81,15 @@ Files with the `.ll` extension are automatically recognized as L source files.
 };
 ```
 
-## Configuration
+## 4. Links
 
-- `l-language-vscode-extension.serverPath`: Path to the `L` binary. If empty, it falls back to `L` on the `PATH`.
-- `l-language-vscode-extension.trace.server`: Trace level of LSP server.
-- 
+- [L Language Website](https://l-lang.com)
+- [Tutorial](https://l-lang.com/tutorials/)
 
-## Packaging
+## 5. Note
+
+1. L version **v2026.11.0** or later is required.
+2. For packaging, do:
 
 ```bash
 $ npm install -g @vscode/vsce typescript
@@ -75,12 +97,3 @@ $ npm install vscode-languageclient
 $ npm install --save-dev @types/node @types/vscode dotenv esbuild
 $ ./scripts/packaging.sh
 ```
-
-## Links
-
-- [L Language Website](https://l-lang.com)
-- [Tutorial](https://l-lang.com/tutorials/)
-
-## Note
-
-L version **v2026.11.0** or later is required.
